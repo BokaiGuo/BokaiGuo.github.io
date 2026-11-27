@@ -31,27 +31,7 @@ body {
   border-top: 2px solid #181818;
 }
 
-.masthead {
-  padding: 17px 0 22px;
-}
-
-.masthead h1 {
-  margin: 0;
-  color: #222;
-  font-size: 28px;
-  font-weight: 400;
-  line-height: 1.35;
-  letter-spacing: 0;
-}
-
-.masthead p {
-  margin: 0;
-  color: #777;
-  font-size: 16px;
-}
-
 .site-nav {
-  border-top: 1px solid #ededed;
   border-bottom: 1px solid #e5e5e5;
 }
 
@@ -126,8 +106,25 @@ p {
   display: block;
   width: 150px;
   height: auto;
-  margin: 0 0 16px auto;
+  margin: 0 0 14px auto;
   object-fit: contain;
+}
+
+.profile-name {
+  width: 150px;
+  margin: 0 0 3px auto;
+  color: #222;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.profile-focus {
+  width: 150px;
+  margin: 0 0 16px auto;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
 .personal-motto {
@@ -188,20 +185,6 @@ footer {
     margin-bottom: 0;
   }
 
-  .masthead {
-    padding: 15px 0 18px;
-  }
-
-  .masthead h1 {
-    font-size: 27px;
-  }
-
-  .masthead p {
-    max-width: 350px;
-    font-size: 15px;
-    line-height: 1.35;
-  }
-
   .nav-links {
     min-height: 44px;
     gap: 24px;
@@ -235,7 +218,12 @@ footer {
 
   .profile-photo {
     width: 132px;
-    margin: 0 0 16px;
+    margin: 0 0 14px;
+  }
+
+  .profile-name,
+  .profile-focus {
+    margin-left: 0;
   }
 
   .personal-motto {
