@@ -9,28 +9,51 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header" id="top">
       <div class="container masthead">
         <h1>Bokai Guo</h1>
-        <p>Artificial Intelligence and Machine Learning</p>
+        <p>Self-Evolving Agents, Representation Learning, and World Models</p>
       </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <div class="container nav-links">
+          <a href="#about">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#interests">Interests</a>
+        </div>
+      </nav>
     </header>
 
+    <section class="quote-banner" aria-label="Quotation">
+      <div class="container quote-banner-inner">
+        <blockquote>
+          <span>Here's to the crazy ones. The misfits. The rebels.</span>
+          <span>The troublemakers.</span>
+          <span>The round pegs in the square holes. The ones who see things differently.</span>
+        </blockquote>
+      </div>
+    </section>
+
     <main class="container">
-      <section aria-labelledby="about-title">
+      <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
-        <img
-          class="profile-photo"
-          src="assets/profile-photo.png"
-          width="104"
-          height="99"
-          alt="Portrait of Bokai Guo"
-        >
-        <p>I study machine learning, large language model inference, and AI infrastructure.</p>
-        <p>My research focuses on enabling systems to explicitly use structural signals, including answer sources, search scope, planning horizons, and shared representations, to improve decision-making and search.</p>
+        <aside class="profile" aria-label="Portrait and personal motto">
+          <img
+            class="profile-photo"
+            src="assets/profile-photo.png"
+            width="104"
+            height="99"
+            alt="Portrait of Bokai Guo"
+          >
+          <blockquote class="personal-motto">
+            <p lang="zh-CN">相信美好的事物确实存在。耐心走过跌宕起伏，静待不完美的沙砾脱落，让它最终显露。</p>
+            <p lang="en">Believe that something beautiful exists. Walk patiently through every rise and fall, and let the grains of imperfection fall away until it finally reveals itself.</p>
+          </blockquote>
+        </aside>
+        <p>I study self-evolving agents, representation learning, and world models.</p>
+        <p id="interests">My research focuses on enabling systems to explicitly use structural signals, including answer sources, search scope, planning horizons, and shared representations, to improve decision-making and search.</p>
       </section>
 
-      <section class="selected-work" aria-labelledby="work-title">
+      <section class="selected-work" id="publications" aria-labelledby="work-title">
         <h2 id="work-title">Selected work</h2>
         <ul class="publications">
           <li>
