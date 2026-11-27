@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bokai Guo's research across language-model reasoning, program evolution, federated learning, and world-model planning.">
+    <meta name="theme-color" content="#f8fbf9">
+    <title>Bokai Guo | Research</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="#top" aria-label="Bokai Guo, home">
+          <span class="wordmark-mark" aria-hidden="true">BG</span>
+          <span>Bokai Guo</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="intro shell" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Research profile</p>
+          <h1 id="page-title">Bokai Guo</h1>
+          <p class="intro-lede">My work has moved across several areas of AI and machine learning: language-model reasoning, LLM-driven program evolution, federated clustering, and planning with learned world models.</p>
+          <p class="intro-note">These projects reflect different periods and research interests. Each addresses its own questions, methods, and application domain.</p>
+        </div>
+        <div class="intro-aside" aria-label="Research areas">
+          <p class="aside-label">Research areas</p>
+          <ul>
+            <li><span>01</span> Language-model reasoning</li>
+            <li><span>02</span> Program evolution</li>
+            <li><span>03</span> Federated learning</li>
+            <li><span>04</span> World-model planning</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="research-section" id="research" aria-labelledby="research-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Selected work</p>
+              <h2 id="research-title">Research</h2>
+            </div>
+            <p class="section-deck">A selection of projects from different stages and fields.</p>
+          </div>
+
+          <div class="work-group">
+            <div class="group-heading">
+              <h3>In submission</h3>
+              <span class="group-count">03 papers</span>
+            </div>
+
+            <article class="paper-row paper-row--image">
+              <div class="paper-copy">
+                <p class="paper-field"><span class="field-index">01</span> World models · Planning</p>
+                <h4>Planning When to Replan: Horizon-Sensitivity as a Routing Signal for Frozen World Models</h4>
+                <p class="paper-venue">Submitted to CVPR 2027</p>
+                <p class="paper-summary">Studies how horizon sensitivity can help a planner choose between continuing an existing plan and obtaining a new observation before replanning with a frozen visual world model.</p>
+              </div>
+              <figure class="paper-visual">
+                <img src="assets/world-model-planning.png" alt="Illustration of visual world-model planning, comparing continued execution with observing and replanning">
+                <figcaption>Planning with a frozen visual world model</figcaption>
+              </figure>
+            </article>
+
+            <article class="paper-row paper-row--image">
+              <div class="paper-copy">
+                <p class="paper-field"><span class="field-index">02</span> Language models · Social reasoning</p>
+                <h4>When Language Rewrites the Answer Source: Typed Arbitration and Subadditive Composition in Foundation Models</h4>
+                <p class="paper-venue">Submitted to a NeurIPS Workshop</p>
+                <p class="paper-summary">Examines how linguistic changes affect which source a model follows when belief, reality, another agent, and distractors compete as answers, and tests how linguistic constraints compose.</p>
+              </div>
+              <figure class="paper-visual">
+                <img src="assets/language-model-answer-sources.png" alt="Statistical figure comparing pairwise and full-set answer-source decisions across language models">
+                <figcaption>Typed answer-source evaluation</figcaption>
+              </figure>
+            </article>
+
+            <article class="paper-row paper-row--image">
+              <div class="paper-copy">
+                <p class="paper-field"><span class="field-index">03</span> LLMs · Program evolution</p>
+                <h4>Improving LLM-driven program evolution with dynamic scope</h4>
+                <p class="paper-venue">Submitted to ICLR</p>
+                <p class="paper-summary">Studies dynamic scope for LLM-driven program evolution: changing which program regions may be edited as search evidence changes, rather than restricting the process to fixed regions.</p>
+              </div>
+              <figure class="paper-visual">
+                <img src="assets/dynamic-program-scope.png" alt="Diagram contrasting fixed predefined program regions with a dynamic scope that can retain, widen, or redirect the editable boundary">
+                <figcaption>Dynamic scope as search state</figcaption>
+              </figure>
+            </article>
+          </div>
+
+          <div class="work-group work-group--past">
+            <div class="group-heading">
+              <h3>Earlier work</h3>
+              <span class="group-count">Published</span>
+            </div>
+            <article class="paper-row paper-row--published">
+              <div class="paper-copy">
+                <p class="paper-field"><span class="field-index">04</span> Federated learning · Clustering</p>
+                <h4>Deep Subspace Clustering Method Based on Federated Learning Framework</h4>
+                <p class="paper-venue">ICIAAI 2025 · Published</p>
+                <p class="paper-summary">Introduces FedDESC, combining local deep feature learning and subspace clustering with federated aggregation, so clients can collaborate without centralizing their data.</p>
+              </div>
+              <div class="published-mark" aria-hidden="true">
+                <span class="published-mark-top">2025</span>
+                <span class="published-mark-rule"></span>
+                <span class="published-mark-bottom">FEDERATED<br>CLUSTERING</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section shell" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">About</p>
+        <div class="about-content">
+          <h2 id="about-title">Research across changing interests.</h2>
+          <p>My research experience spans social reasoning in language models, evolutionary search over programs, federated subspace clustering, and planning with frozen world models. This page highlights selected papers from those distinct areas.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>Bokai Guo</span>
+        <span>Research homepage</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
