@@ -41,13 +41,12 @@
             alt="Portrait of Bokai Guo"
           >
           <p class="profile-name">Bokai Guo</p>
-          <p class="profile-focus">Self-Evolving Agents, Representation Learning, and World Models</p>
           <blockquote class="personal-motto">
             <p lang="zh-CN">相信美好的事物确实存在。耐心走过跌宕起伏，静待不完美的沙砾脱落，让它最终显露。</p>
             <p lang="en">Believe that something beautiful exists. Walk patiently through every rise and fall, and let the grains of imperfection fall away until it finally reveals itself.</p>
           </blockquote>
         </aside>
-        <p>I study self-evolving agents, representation learning, and world models.</p>
+        <p>I study <strong>self-evolving agents, representation learning, and world models</strong>.</p>
         <p id="interests">My research focuses on enabling systems to explicitly use structural signals, including answer sources, search scope, planning horizons, and shared representations, to improve decision-making and search.</p>
       </section>
 
@@ -55,24 +54,80 @@
         <h2 id="work-title">Selected work</h2>
         <ul class="publications">
           <li>
-            <strong>Improving LLM-driven program evolution with dynamic scope</strong><br>
-            Submitted to ICLR<br>
-            Dynamic scope allows an LLM-driven evolutionary search process to change which program regions may be edited as evidence accumulates.
+            <figure class="paper-figure">
+              <div class="paper-image-frame">
+                <img
+                  src="assets/dynamic-program-scope.png"
+                  width="682"
+                  height="401"
+                  loading="lazy"
+                  alt="Dynamic scope framework showing how editable program regions can change during search"
+                >
+              </div>
+              <figcaption>Dynamic scope as search state.</figcaption>
+            </figure>
+            <div class="paper-info">
+              <strong>Improving LLM-driven program evolution with dynamic scope</strong><br>
+              ICLR 2027<br>
+              Dynamic scope allows an LLM-driven evolutionary search process to change which program regions may be edited as evidence accumulates.
+            </div>
           </li>
           <li>
-            <strong>When Language Rewrites the Answer Source: Typed Arbitration and Subadditive Composition in Foundation Models</strong><br>
-            NeurIPS 2026 LP4FM<br>
-            A study of how linguistic interventions change the answer source selected by foundation models when competing sources are present.
+            <figure class="paper-figure">
+              <div class="paper-image-frame">
+                <img
+                  src="assets/language-model-answer-sources.png"
+                  width="2309"
+                  height="893"
+                  loading="lazy"
+                  alt="Statistical results for typed answer-source arbitration across language models"
+                >
+              </div>
+              <figcaption>Typed answer-source evaluation.</figcaption>
+            </figure>
+            <div class="paper-info">
+              <strong>When Language Rewrites the Answer Source: Typed Arbitration and Subadditive Composition in Foundation Models</strong><br>
+              NeurIPS 2026 LP4FM<br>
+              A study of how linguistic interventions change the answer source selected by foundation models when competing sources are present.
+            </div>
           </li>
           <li>
-            <strong>Planning When to Replan: Horizon-Sensitivity as a Routing Signal for Frozen World Models</strong><br>
-            Submitted to CVPR 2027<br>
-            Horizon sensitivity is studied as a signal for deciding when a planner should continue an existing plan or observe and replan.
+            <figure class="paper-figure">
+              <div class="paper-image-frame">
+                <img
+                  src="assets/world-model-planning.png"
+                  width="2022"
+                  height="778"
+                  loading="lazy"
+                  alt="World-model planning diagram comparing continued execution with observing and replanning"
+                >
+              </div>
+              <figcaption>Horizon-sensitive routing for frozen world models.</figcaption>
+            </figure>
+            <div class="paper-info">
+              <strong>Planning When to Replan: Horizon-Sensitivity as a Routing Signal for Frozen World Models</strong><br>
+              Submitted to CVPR 2027<br>
+              Horizon sensitivity is studied as a signal for deciding when a planner should continue an existing plan or observe and replan.
+            </div>
           </li>
           <li>
-            <strong>Deep Subspace Clustering Method Based on Federated Learning Framework</strong><br>
-            ICIAAI 2025<br>
-            A federated deep subspace clustering method that supports collaborative representation learning without centralizing client data.
+            <figure class="paper-figure">
+              <div class="paper-image-frame">
+                <img
+                  src="assets/feddesc-framework.png"
+                  width="444"
+                  height="293"
+                  loading="lazy"
+                  alt="FedDESC architecture with encoder, decoder, embedded representations, subspace bases, and affinity vectors"
+                >
+              </div>
+              <figcaption>Overview of the FedDESC method.</figcaption>
+            </figure>
+            <div class="paper-info">
+              <strong>Deep Subspace Clustering Method Based on Federated Learning Framework</strong><br>
+              ICIAAI 2025<br>
+              A federated deep subspace clustering method that supports collaborative representation learning without centralizing client data.
+            </div>
           </li>
         </ul>
       </section>

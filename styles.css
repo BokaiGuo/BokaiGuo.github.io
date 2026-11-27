@@ -112,19 +112,11 @@ p {
 
 .profile-name {
   width: 150px;
-  margin: 0 0 3px auto;
+  margin: 0 0 15px auto;
   color: #222;
   font-size: 20px;
   font-weight: 700;
   line-height: 1.35;
-}
-
-.profile-focus {
-  width: 150px;
-  margin: 0 0 16px auto;
-  color: #4b5563;
-  font-size: 14px;
-  line-height: 1.45;
 }
 
 .personal-motto {
@@ -152,17 +144,53 @@ p {
 }
 
 .publications {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
   margin: 0;
-  padding-left: 30px;
+  padding: 0;
+  list-style: none;
 }
 
 .publications li {
-  margin-bottom: 17px;
-  padding-left: 1px;
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
 }
 
 .publications strong {
   font-weight: 700;
+}
+
+.paper-figure {
+  width: 230px;
+  margin: 0;
+}
+
+.paper-image-frame {
+  display: flex;
+  width: 100%;
+  aspect-ratio: 23 / 15;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #e2e2e2;
+  background: #fff;
+}
+
+.paper-image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.paper-figure figcaption {
+  margin-top: 5px;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.4;
 }
 
 footer {
@@ -221,8 +249,7 @@ footer {
     margin: 0 0 14px;
   }
 
-  .profile-name,
-  .profile-focus {
+  .profile-name {
     margin-left: 0;
   }
 
@@ -235,6 +262,20 @@ footer {
   }
 
   .publications {
-    padding-left: 23px;
+    gap: 30px;
+  }
+
+  .publications li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .paper-info {
+    order: 1;
+  }
+
+  .paper-figure {
+    order: 2;
+    width: 100%;
   }
 }
