@@ -193,6 +193,22 @@ p {
   line-height: 1.4;
 }
 
+.interests-section {
+  margin-top: 48px;
+}
+
+.interests-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 30px;
+  margin: 0;
+  padding-left: 22px;
+}
+
+.interests-list li {
+  padding-left: 2px;
+}
+
 footer {
   clear: both;
   padding: 24px 0 36px;
@@ -277,5 +293,9 @@ footer {
   .paper-figure {
     order: 2;
     width: 100%;
+  }
+
+  .interests-section {
+    margin-top: 38px;
   }
 }
