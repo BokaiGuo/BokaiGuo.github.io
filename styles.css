@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  font-family: Helvetica, Arial, sans-serif;
+  font-family: Cantarell, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
   font-synthesis: none;
 }
 
@@ -17,8 +17,8 @@ body {
   margin: 0;
   background: #fff;
   color: #222;
-  font-size: 18px;
-  line-height: 1.4;
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 .container {
@@ -87,7 +87,9 @@ body {
 h2 {
   margin: 0 0 16px;
   color: #181818;
-  font-size: 30px;
+  font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 600;
   line-height: 1.35;
   letter-spacing: 0;
 }
@@ -114,8 +116,9 @@ p {
   width: 150px;
   margin: 0 0 15px auto;
   color: #222;
-  font-size: 20px;
-  font-weight: 700;
+  font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: 600;
   line-height: 1.35;
 }
 
@@ -160,7 +163,9 @@ p {
 }
 
 .publications strong {
-  font-weight: 700;
+  font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .paper-figure {
@@ -218,7 +223,7 @@ footer {
 
 @media (max-width: 640px) {
   body {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .container {
@@ -251,7 +256,7 @@ footer {
   }
 
   h2 {
-    font-size: 27px;
+    font-size: 25px;
   }
 
   .profile {
